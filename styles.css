@@ -1,10 +1,11 @@
 /* Variables globales de color y fuente */
 :root {
-    --color-primario: #0f172a;   /* Azul oscuro industrial */
-    --color-acento: #0284c7;     /* Azul botones */
+    --color-primario:#F27731;   /* naranja */
+    --color-acento: #f27731;     /* naranja */
     --color-whatsapp: #16a34a;   /* Verde WhatsApp */
-    --color-fondo: #bccdc0;      /* Gris muy claro limpio */
-    --color-texto: #1e293b;
+    --color-fondo: #1F2937;      /* Gris muy claro limpio */
+    --color-texto: #101214;      /* negro para texto principal */
+    --color-texto-secundario: #ffffff; /* Blanco para texto secundario */
 }
 
 * {
@@ -22,17 +23,18 @@ body {
 
 /* Barra superior con Flexbox */
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 5%;
-    background-color: #ffffff;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 5%;
+  background-color: transparent; /* Fondo transparente */
+  position: relative;
+  z-index: 10; /* Asegura que los botones queden encima */
 }
 
 .logo {
-    font-size: 1.2rem;
-    color: var(--color-primario);
+  font-size: 1.3rem;
+  color: #ffffff; /* Logo en blanco para que resalte sobre la foto */
 }
 
 .btn-header {
@@ -46,11 +48,17 @@ body {
 
 /* Hero Section */
 .hero {
-    text-align: center;
-    padding: 4rem 5%;
-    background-color: var(--color-primario);
-    color: #ffffff;
+  margin-top: -80px; /* Sube el fondo hasta el borde superior de la pantalla */
+  padding: 8.5rem 1.5rem 5rem 1.5rem; /* Espacio extra arriba para compensar la barra */
+  background: linear-gradient(rgba(15, 23, 42, 0.78), rgba(163, 117, 57, 0.88)),
+              url('img/fondo.webp');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+
 }
+
 
 .hero h1 {
     font-size: 2.2rem;
@@ -63,7 +71,7 @@ body {
     font-size: 1.1rem;
     max-width: 600px;
     margin: 0 auto 2rem;
-    color: #cbd5e1;
+    color: #ffffff;
 }
 
 /* Botones de WhatsApp y Maps */
@@ -94,7 +102,7 @@ body {
     text-align: center;
     margin-bottom: 2rem;
     font-size: 1.8rem;
-    color: var(--color-primario);
+    color: #ffffff;
 }
 
 .contenedor-tarjetas {
@@ -113,7 +121,7 @@ body {
 
 .tarjeta h3 {
     margin-bottom: 0.8rem;
-    color: var(--color-primario);
+    color: var(--color-texto);
 }
 
 /* Confianza y Ubicación */
@@ -122,12 +130,16 @@ body {
     max-width: 800px;
     margin: 0 auto;
     text-align: center;
+
 }
 
 .lista-beneficios {
-    list-style: none;
-    margin-bottom: 2rem;
-    font-size: 1.1rem;
+  list-style: none;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+  display: inline-block; /* Ajusta el ancho de la lista al texto más largo */
+  text-align: left;      /* Mantiene los ✅ alineados entre sí */
+  color:#ffffff
 }
 
 .lista-beneficios li {
@@ -154,7 +166,7 @@ body {
     text-align: center;
     padding: 3rem 5%;
     background-color: var(--color-primario);
-    color: #cbd5e1;
+    color: #ffffff;
     margin-top: 3rem;
 }
 
